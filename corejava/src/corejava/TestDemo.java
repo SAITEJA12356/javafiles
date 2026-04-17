@@ -4,6 +4,7 @@ public class TestDemo {
 	static  void method1() {
 		System.out.println("Hiii");
 	}
+	public Object bi1;
 	void method2() {
 		System.out.println("Bye");
 	}
